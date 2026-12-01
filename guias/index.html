@@ -66,6 +66,39 @@ pre{white-space:pre-wrap;background:#0B1020;border:1px solid #2b3566;border-radi
 {
 // Cada guía: palabra que se comenta en el reel, título y contenido (HTML).
 const GUIAS = [
+ {id:"tararea", fecha:"2026-12-01", titulo:"Tararea una canción y Google te dice cuál es (con fuentes)", html:`
+  <ul>
+   <li><b>Google lanzó "Hum to Search" (buscar tarareando) el 15 de octubre de 2020</b>, en su evento Search On (<a href="https://blog.google/products/search/hum-to-search/" rel="noopener">blog oficial de Google</a>).</li>
+   <li><b>Cómo se usa:</b> en la app de Google o el widget de búsqueda, toca el micrófono y di "¿qué canción es esta?" o pulsa "Buscar una canción"; luego tararea, silba o canta de 10 a 15 segundos. Con el Asistente: "Hey Google, ¿qué canción es esta?" (blog de Google).</li>
+   <li><b>No hace falta tener buen oído:</b> Google muestra las opciones más probables según la melodía (blog de Google).</li>
+   <li><b>Cómo funciona:</b> los modelos de aprendizaje automático convierten el audio en una secuencia de números que representa la melodía, como una huella, y quitan los instrumentos y el timbre de la voz (blog de Google).</li>
+   <li><b>Compara tu melodía directamente con las grabaciones de estudio,</b> sin versiones tarareadas de cada canción; en 2020 trabajaba con más de medio millón de canciones que se actualizan continuamente (<a href="https://research.google/blog/the-machine-learning-behind-hum-to-search/" rel="noopener">Google Research, 12-11-2020</a>).</li>
+   <li><b>En el lanzamiento</b> estaba en inglés en iOS y en más de 20 idiomas en Android (blog de Google, 2020).</li>
+  </ul>
+  <p class="small">Resumen: basta con tararear unos segundos para que Google encuentre la canción que tienes en la cabeza.</p>`,
+  amazon:[{texto:"Auriculares inalámbricos",busqueda:"auriculares inalámbricos"},{texto:"Altavoces Bluetooth",busqueda:"altavoces Bluetooth"},{texto:"Micrófonos USB para el móvil o el ordenador",busqueda:"micrófono USB"}]},
+ {id:"extremo", fecha:"2026-11-30", titulo:"El animal que sobrevivió al espacio sin traje (con fuentes)", html:`
+  <ul>
+   <li><b>En septiembre de 2007, unos 3.000 tardígrados viajaron al espacio</b> en la misión orbital Foton-M3 de la ESA (experimento TARDIS), que duró 12 días (<a href="https://www.esa.int/Our_Activities/Human_Spaceflight/Research/Tiny_animals_survive_exposure_to_space" rel="noopener">ESA</a>).</li>
+   <li><b>Fue la primera vez que se probó si un animal sobrevivía al espacio abierto,</b> en una órbita baja de unos 270 km (Jönsson y otros, Current Biology, 2008; <a href="https://www.sciencedaily.com/releases/2008/09/080908135906.htm" rel="noopener">ScienceDaily / Cell Press</a>).</li>
+   <li><b>La mayoría sobrevivió al vacío y a los rayos cósmicos;</b> algunos aguantaron también la radiación ultravioleta del Sol, más de 1.000 veces más intensa que en la superficie de la Tierra. Los supervivientes se reprodujeron con normalidad (ScienceDaily / Cell Press).</li>
+   <li><b>Miden normalmente 1 mm o menos</b>, tienen cuatro pares de patas cortas y se conocen más de 1.100 especies. También se les llama osos de agua o cerditos de musgo (<a href="https://www.britannica.com/animal/tardigrade" rel="noopener">Britannica</a>).</li>
+   <li><b>Su truco: secarse.</b> Se encogen en una bolita (llamada "tun") y su metabolismo puede bajar hasta el 0,01 % de lo normal; así resisten años o incluso décadas (Britannica).</li>
+   <li><b>Ojo:</b> no son indestructibles. Resisten sobre todo en ese estado deshidratado (criptobiosis).</li>
+  </ul>
+  <p class="small">Resumen: un animal de menos de un milímetro aguantó el vacío del espacio y volvió para tener crías.</p>`,
+  amazon:[{texto:"Microscopios para principiantes",busqueda:"microscopio para principiantes"},{texto:"Libros de animales extremos",busqueda:"libro animales extremos"},{texto:"Kits de ciencia para niños",busqueda:"kit de ciencia para niños"}]},
+ {id:"microondas", fecha:"2026-11-29", titulo:"Tu microondas existe por una chocolatina derretida (con fuentes)", html:`
+  <ul>
+   <li><b>Percy Spencer, ingeniero de Raytheon, notó que se le había derretido una chocolatina en el bolsillo</b> mientras trabajaba cerca de un magnetrón de radar encendido. History.com lo sitúa en 1945; IEEE Spectrum, en 1946 (<a href="https://www.history.com/articles/microwave-oven-invention" rel="noopener">History.com</a>; <a href="https://spectrum.ieee.org/a-history-of-the-microwave-oven" rel="noopener">IEEE Spectrum</a>).</li>
+   <li><b>Luego acercó granos de maíz al magnetrón y se hicieron palomitas;</b> con un huevo, la cáscara reventó (<a href="https://www.aps.org/apsnews/2015/10/first-patent-for-microwave" rel="noopener">APS News</a>; History.com).</li>
+   <li><b>Raytheon pidió la patente de cocinar con microondas el 8 de octubre de 1945</b> (APS News).</li>
+   <li><b>El primer horno comercial, el Radarange, medía casi 1,8 m, pesaba unos 340 kg y costaba unos 5.000 dólares.</b> Era para restaurantes, barcos y trenes, no para casas (APS News; History.com; IEEE Spectrum).</li>
+   <li><b>El primer microondas de encimera para casa que se hizo popular fue el Amana Radarange de 1967</b>, a 495 dólares (History.com; IEEE Spectrum).</li>
+   <li><b>Spencer dejó la escuela en quinto curso para trabajar</b> y aprendió por su cuenta; aun así acumuló cientos de patentes (APS News; History.com).</li>
+  </ul>
+  <p class="small">Resumen: una chocolatina derretida y unas palomitas llevaron al aparato que hoy está en casi todas las cocinas.</p>`,
+  amazon:[{texto:"Libros de inventos y descubrimientos",busqueda:"libro inventos y descubrimientos"},{texto:"Kits de ciencia para niños",busqueda:"kit de ciencia para niños"},{texto:"Palomiteras de microondas de silicona",busqueda:"palomitero microondas silicona"}]},
  {id:"google", fecha:"2026-11-30", titulo:"3 IAs de Google que casi nadie usa (con enlaces y fuentes)", html:`
   <ul>
    <li><b>NotebookLM</b> (<a href="https://notebook.google/" rel="noopener">notebook.google</a>): subes tus fuentes (documentos, enlaces) y su <i>Audio Overview</i> crea una conversación entre dos presentadores de IA que las resume. Tiene formatos como Deep Dive, Brief, Critique y Debate, y funciona en más de 80 idiomas (<a href="https://support.google.com/notebooklm/answer/16212820" rel="noopener">ayuda oficial de Google</a>).</li>
